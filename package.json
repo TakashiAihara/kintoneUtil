@@ -14,7 +14,7 @@
     "@babel/preset-typescript": "^7.10.4",
     "@cybozu/eslint-config": "^11.0.0",
     "@kintone/customize-uploader": "^3.0.8",
-    "@kintone/dts-gen": "^3.0.5",
+    "@kintone/dts-gen": "^10.0.1",
     "@kintone/plugin-manifest-validator": "^3.0.7",
     "@kintone/plugin-packer": "^3.0.6",
     "@kintone/plugin-uploader": "^4.1.1",
